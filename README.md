@@ -1,12 +1,12 @@
 # Employee Work Time Visualization - C# Console Application
 
-A complete C# solution for **Task 2** that fetches employee work time data from a REST API and generates:
+A complete C# solution that fetches employee work time data from a REST API and generates:
 1. **HTML Table Report** - Showing employees ordered by total hours worked
 2. **Pie Chart Image** - Visual representation of work time distribution
 
 ## 🚀 Features
 
-### Task 2a - HTML Table Visualization ✅
+### HTML Table Visualization ✅
 - Fetches data from REST API endpoint
 - Displays employees ordered by total time worked (descending)
 - **Highlights rows red for employees with less than 100 hours worked**
@@ -14,7 +14,7 @@ A complete C# solution for **Task 2** that fetches employee work time data from 
 - Responsive HTML design with modern styling
 - Professional table layout
 
-### Task 2b - Pie Chart Generation ✅
+### Pie Chart Generation ✅
 - **Generates PNG image** with pie chart visualization
 - Shows percentage distribution of work time by employee
 - Includes legend with employee names, hours, and percentages
@@ -80,25 +80,6 @@ A complete C# solution for **Task 2** that fetches employee work time data from 
    - Right-click on Dependencies → Manage NuGet Packages
    - Install `Newtonsoft.Json` and `System.Drawing.Common`
 4. **Build and Run** (F5)
-
-## 📁 Complete File Structure
-
-You need to create these files:
-
-```
-EmployeeVisualization/
-├── Models/
-│   ├── TimeEntry.cs           # API response model
-│   └── EmployeeSummary.cs     # Processed employee data model
-├── Services/
-│   ├── ApiService.cs          # Handles API communication
-│   ├── DataProcessingService.cs # Processes raw time entries
-│   ├── HtmlGenerationService.cs # Generates HTML reports
-│   └── ChartGenerationService.cs # Creates pie chart images
-├── Program.cs                 # Main application entry point
-├── EmployeeVisualization.csproj # Project configuration
-└── README.md                  # This file
-```
 
 ## 📊 Output Files
 
@@ -212,15 +193,6 @@ Press any key to exit...
 - Verify internet connectivity
 - Ensure no antivirus blocking the executable
 
-## 🎯 Assignment Success Criteria
-
-✅ **Task 2a**: HTML table generation with row highlighting  
-✅ **Task 2b**: PNG pie chart image generation  
-✅ **API Integration**: Fetches from specified endpoint  
-✅ **Data Processing**: Correctly calculates total hours per employee  
-✅ **Sorting**: Employees ordered by total time worked  
-✅ **Highlighting**: Red rows for employees with <100 hours  
-✅ **Chart**: Percentage-based pie chart saved as PNG  
 
 ## 📞 Support
 
