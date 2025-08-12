@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Employee Work Time Summary</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
+.container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+h1 { color: #333; text-align: center; margin-bottom: 30px; }
+.summary { background: #e8f4f8; padding: 10px; border-radius: 4px; margin-bottom: 20px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+th { background-color: #f8f9fa; font-weight: bold; color: #495057; }
+tr:hover { background-color: #f8f9fa; }
+.low-hours { background-color: #ffebee !important; }
+.low-hours:hover { background-color: #ffcdd2 !important; }
+.total-hours { font-weight: bold; color: #28a745; }
+.low-hours .total-hours { color: #dc3545; }
+.stats { display: flex; justify-content: space-around; margin-bottom: 20px; }
+.stat-item { text-align: center; }
+.stat-number { font-size: 24px; font-weight: bold; color: #007bff; }
+.stat-label { color: #6c757d; font-size: 14px; }
+h2.chart-title { text-align: center; margin-top: 40px; }
+.chart-container { text-align: center; margin-top: 20px; }
+.chart-container img { max-width: 100%; height: auto; border: 1px solid #ccc; border-radius: 8px; }
+</style>
+</head>
+<body>
+<div class='container'>
+<h1>Employee Work Time Summary</h1>
+<div class='stats'>
+<div class='stat-item'><div class='stat-number'>10</div><div class='stat-label'>Total Employees</div></div>
+<div class='stat-item'><div class='stat-number'>1598.5</div><div class='stat-label'>Total Hours</div></div>
+<div class='stat-item'><div class='stat-number'>159.8</div><div class='stat-label'>Average Hours</div></div>
+<div class='stat-item'><div class='stat-number'>2</div><div class='stat-label'>Low Hours (&lt;100)</div></div>
+</div>
+<div class='summary'><strong>Loaded employees:</strong> 10</div>
+<table>
+<thead>
+<tr><th>Name</th><th>Total Time Worked (hrs)</th></tr>
+</thead>
+<tbody>
+<tr class=''>
+<td>Patrick Huthinson</td>
+<td class='total-hours'>212.13</td>
+</tr>
+<tr class=''>
+<td>Abhay Singh</td>
+<td class='total-hours'>207.65</td>
+</tr>
+<tr class=''>
+<td>Stewart Malachi</td>
+<td class='total-hours'>197.83</td>
+</tr>
+<tr class=''>
+<td>John Black</td>
+<td class='total-hours'>197.02</td>
+</tr>
+<tr class=''>
+<td>Mary Poppins</td>
+<td class='total-hours'>167.92</td>
+</tr>
+<tr class=''>
+<td>Tim Perkinson</td>
+<td class='total-hours'>163.17</td>
+</tr>
+<tr class=''>
+<td>Kavvay Verma</td>
+<td class='total-hours'>158.12</td>
+</tr>
+<tr class=''>
+<td>Rita Alley</td>
+<td class='total-hours'>112.18</td>
+</tr>
+<tr class='low-hours'>
+<td>Raju Sunuwar</td>
+<td class='total-hours'>95.67</td>
+</tr>
+<tr class='low-hours'>
+<td>Tamoy Smith</td>
+<td class='total-hours'>86.78</td>
+</tr>
+</tbody>
+</table>
+<h2 class='chart-title'>Work Time Distribution</h2>
+<div class='chart-container'>
+<img src='employee-pie-chart.png' alt='Employee Work Time Distribution Pie Chart' />
+</div>
+</div>
+</body>
+</html>

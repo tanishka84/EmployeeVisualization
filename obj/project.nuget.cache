@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "4o7o9zuVySs=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\tanis\\EmployeeVisualization\\EmployeeVisualization.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tanis\\.nuget\\packages\\microsoft.win32.systemevents\\9.0.8\\microsoft.win32.systemevents.9.0.8.nupkg.sha512",
+    "C:\\Users\\tanis\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\tanis\\.nuget\\packages\\system.drawing.common\\9.0.8\\system.drawing.common.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
